@@ -32,9 +32,3 @@ dex_import {
 	owner: "mediatek",
 	jars: ["proprietary/framework/mediatek-telephony-base.jar"],
 }
-
-dex_import {
-	name: "mediatek-telephony-common",
-	owner: "mediatek",
-	jars: ["proprietary/framework/mediatek-telephony-common.jar"],
-}
