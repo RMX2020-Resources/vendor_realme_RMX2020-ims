@@ -22,12 +22,6 @@ dex_import {
 }
 
 dex_import {
-	name: "mediatek-telecom-common",
-	owner: "mediatek",
-	jars: ["proprietary/framework/mediatek-telecom-common.jar"],
-}
-
-dex_import {
 	name: "mediatek-telephony-base",
 	owner: "mediatek",
 	jars: ["proprietary/framework/mediatek-telephony-base.jar"],
